@@ -3,17 +3,283 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Amizrakel School — Dashboard</title>
     <link rel="stylesheet" href="my.css">
 </head>
 <body>
-    <div id="div">
-        <img id="work" src="logoapk.jpg.jpg" alt="Amizrakel School logo">
-        <span id="separet" aria-hidden="true">|</span>
-        <div id="brand-text">
-            <p id="school"><strong>Amizrakel School</strong></p>
-            <p id="mgt">(Management)</p>
+    <div class="app-shell">
+        <div class="backdrop" id="backdrop" hidden></div>
+
+        <!-- Left Sidebar -->
+        <aside class="sidebar" id="sidebar" aria-label="Primary Navigation">
+            <div class="sidebar-brand">
+                <img src="logoapk.jpg.jpg" alt="Amizrakel School logo" class="sidebar-logo">
+                <div class="sidebar-brand-name">Amizrakel School</div>
+            </div>
+
+            <nav class="nav-list">
+                <button class="nav-item active" type="button" data-section="home">
+                    <span class="nav-icon">⌂</span>
+                    <span>Home</span>
+                </button>
+                <button class="nav-item" type="button" data-section="courses">
+                    <span class="nav-icon">📖</span>
+                    <span>Courses</span>
+                </button>
+                <button class="nav-item" type="button" data-section="materials">
+                    <span class="nav-icon">⬇</span>
+                    <span>Study Materials</span>
+                </button>
+                <button class="nav-item" type="button" data-section="profile">
+                    <span class="nav-icon">👤</span>
+                    <span>Profile</span>
+                </button>
+                <button class="nav-item" type="button" data-section="settings">
+                    <span class="nav-icon">⚙</span>
+                    <span>Settings</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>Study Smart<br>Achieve More</p>
+            </div>
+        </aside>
+
+        <!-- Main Workspace -->
+        <div class="main-wrap">
+            <!-- Top Header -->
+            <header class="topbar">
+                <div class="topbar-left">
+                    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open menu" aria-expanded="false">
+                        ☰
+                    </button>
+                    <div class="header-brand">
+                        <span class="header-mark" aria-hidden="true">🎓</span>
+                        <div class="header-titles">
+                            <div class="header-title">Amizrakel School</div>
+                            <div class="header-sub">(Management)</div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="topbar-right">
+                    <label class="search-box">
+                        <span class="search-icon" aria-hidden="true">🔍</span>
+                        <input id="searchInput" type="search" placeholder="Search courses..." autocomplete="off">
+                    </label>
+                    <a class="avatar-btn" href="page2.html" title="Open Second Page" aria-label="Profile and second page">
+                        👤
+                    </a>
+                </div>
+            </header>
+
+            <!-- Content Grid -->
+            <main class="content-grid">
+                <section class="primary-column">
+                    <!-- Hero Banner -->
+                    <div class="hero-card">
+                        <div class="hero-copy">
+                            <h1 id="heroTitle">Welcome to <span>Amizrakel School!</span></h1>
+                            <p id="heroSubtitle">Your complete Business Management study platform</p>
+                            <button class="hero-cta" id="startBtn" type="button">
+                                Start Learning <span>→</span>
+                            </button>
+                        </div>
+                        <div class="hero-visual" aria-hidden="true">
+                            <div class="hero-cap">🎓📚</div>
+                        </div>
+                        <div class="hero-dots" role="tablist" aria-label="Banner slides">
+                            <button class="dot active" type="button" data-slide="0" aria-label="Slide 1"></button>
+                            <button class="dot" type="button" data-slide="1" aria-label="Slide 2"></button>
+                            <button class="dot" type="button" data-slide="2" aria-label="Slide 3"></button>
+                        </div>
+                    </div>
+
+                    <!-- Our Features -->
+                    <div class="section-block">
+                        <h2 class="section-heading"><span class="star">★</span> Our Features</h2>
+                        <div class="features-grid-3">
+                            <a class="feature-tile" href="page2.html">
+                                <span class="tile-badge">📝</span>
+                                <span class="tile-text">
+                                    <strong>Practice Quiz</strong>
+                                    <small>Test your knowledge</small>
+                                </span>
+                                <span class="tile-arrow">→</span>
+                            </a>
+
+                            <a class="feature-tile" href="page2.html">
+                                <span class="tile-badge">🗂</span>
+                                <span class="tile-text">
+                                    <strong>Flashcards</strong>
+                                    <small>Study smart</small>
+                                </span>
+                                <span class="tile-arrow">→</span>
+                            </a>
+
+                            <a class="feature-tile" href="page2.html">
+                                <span class="tile-badge">📈</span>
+                                <span class="tile-text">
+                                    <strong>Learning Progress</strong>
+                                    <small>Track your progress</small>
+                                </span>
+                                <span class="tile-arrow">→</span>
+                            </a>
+
+                            <a class="feature-tile" href="page2.html">
+                                <span class="tile-badge">📅</span>
+                                <span class="tile-text">
+                                    <strong>Study Planner</strong>
+                                    <small>Plan your study</small>
+                                </span>
+                                <span class="tile-arrow">→</span>
+                            </a>
+
+                            <a class="feature-tile" href="page2.html">
+                                <span class="tile-badge">🗒</span>
+                                <span class="tile-text">
+                                    <strong>Personal Notes</strong>
+                                    <small>Take and save notes</small>
+                                </span>
+                                <span class="tile-arrow">→</span>
+                            </a>
+
+                            <a class="feature-tile" href="page2.html">
+                                <span class="tile-badge">⏱</span>
+                                <span class="tile-text">
+                                    <strong>Study Timer</strong>
+                                    <small>Focus better</small>
+                                </span>
+                                <span class="tile-arrow">→</span>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- More Features -->
+                    <div class="section-block">
+                        <h2 class="section-heading"><span class="star">★</span> More Features</h2>
+                        <div class="features-grid-2">
+                            <a class="feature-tile" href="page2.html">
+                                <span class="tile-badge">💬</span>
+                                <span class="tile-text">
+                                    <strong>Student Discussion Forum</strong>
+                                    <small>Ask, share and learn together</small>
+                                </span>
+                                <span class="tile-arrow">→</span>
+                            </a>
+
+                            <a class="feature-tile" href="page2.html">
+                                <span class="tile-badge">📢</span>
+                                <span class="tile-text">
+                                    <strong>Announcements</strong>
+                                    <small>Get the latest updates</small>
+                                </span>
+                                <span class="tile-arrow">→</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Right Column -->
+                <aside class="side-column">
+                    <div class="panel-card">
+                        <h2 class="panel-title"><span class="trophy">🏆</span> Quick Access</h2>
+                        <ul class="quick-list">
+                            <li><a href="page2.html"><span>📅 Study Planner</span><span>›</span></a></li>
+                            <li><a href="page2.html"><span>📊 Learning Progress</span><span>›</span></a></li>
+                            <li><a href="page2.html"><span>🔔 Notifications</span><span>›</span></a></li>
+                            <li><a href="page2.html"><span>👤 My Profile</span><span>›</span></a></li>
+                        </ul>
+                    </div>
+
+                    <div class="quote-card">
+                        <div class="quote-mark">“</div>
+                        <p>Education is the key to a better future.</p>
+                    </div>
+
+                    <div class="panel-card">
+                        <h2 class="panel-title">📈 Your Learning Progress</h2>
+                        <div class="progress-row">
+                            <div class="progress-ring" style="--pct: 65%;">
+                                <span>65%</span>
+                            </div>
+                            <div class="progress-meta">
+                                <div class="progress-label">Courses Completed</div>
+                                <div class="progress-count">6 / 9</div>
+                            </div>
+                        </div>
+                        <a class="details-btn" href="page2.html">📈 View Details →</a>
+                    </div>
+                </aside>
+            </main>
         </div>
     </div>
+
+    <script>
+        const sidebar = document.getElementById("sidebar");
+        const menuBtn = document.getElementById("menuBtn");
+        const backdrop = document.getElementById("backdrop");
+
+        function setDrawer(open) {
+            sidebar.classList.toggle("open", open);
+            backdrop.hidden = !open;
+            menuBtn.setAttribute("aria-expanded", String(open));
+        }
+
+        menuBtn.addEventListener("click", () => {
+            setDrawer(!sidebar.classList.contains("open"));
+        });
+        backdrop.addEventListener("click", () => setDrawer(false));
+
+        // Nav active state
+        document.querySelectorAll(".nav-item").forEach((btn) => {
+            btn.addEventListener("click", () => {
+                document.querySelectorAll(".nav-item").forEach((b) => b.classList.remove("active"));
+                btn.classList.add("active");
+                setDrawer(false);
+            });
+        });
+
+        // Hero slider dots
+        const slides = [
+            {
+                title: 'Welcome to <span>Amizrakel School!</span>',
+                subtitle: "Your complete Business Management study platform"
+            },
+            {
+                title: 'Track Every <span>Milestone</span>',
+                subtitle: "Quizzes, flashcards, and timers in one workspace"
+            },
+            {
+                title: 'Learn With <span>Your Cohort</span>',
+                subtitle: "Join discussions and catch school announcements"
+            }
+        ];
+        const heroTitle = document.getElementById("heroTitle");
+        const heroSubtitle = document.getElementById("heroSubtitle");
+        const dots = document.querySelectorAll(".dot");
+
+        dots.forEach((dot) => {
+            dot.addEventListener("click", () => {
+                const idx = Number(dot.dataset.slide);
+                heroTitle.innerHTML = slides[idx].title;
+                heroSubtitle.textContent = slides[idx].subtitle;
+                dots.forEach((d) => d.classList.remove("active"));
+                dot.classList.add("active");
+            });
+        });
+
+        // Live card search filter
+        const searchInput = document.getElementById("searchInput");
+        const tiles = document.querySelectorAll(".feature-tile");
+        searchInput.addEventListener("input", () => {
+            const q = searchInput.value.trim().toLowerCase();
+            tiles.forEach((tile) => {
+                const match = tile.textContent.toLowerCase().includes(q);
+                tile.style.display = match ? "" : "none";
+            });
+        });
+    </script>
 </body>
 </html>
+
