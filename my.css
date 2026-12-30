@@ -1,19 +1,29 @@
 #work{
-   transform: translateX() translateY();
-   width: 60px;
+    position: absolute;
+    width: 90px;
+    top: 0%;
+    left:0%;
 }
 #separet{
-    font-size: 70px;
-    transform: translate(70px, -150px);
-    color: rgb(147, 147, 1);
+    color: rgb(224, 224, 1);
+    position: absolute;
+    width: 90px;
+    top: -16%;
+    left:17%;
+    font-size: 90px;
 }
 #school{
+    position: absolute;
     font-size: 20px;
-    transform: translate(90px, -278px);
-    color: rgb(19, 4, 226);
+    top: 0%;
+    left:21%;
+    white-space: nowrap;
+    color: rgb(0, 21, 255);
 }
-#mgt
-{
- transform: translate(120px, -298px);
-    color: rgb(11, 4, 226);
+#mgt{
+    position: absolute;
+    top: 4%;
+    left:24%;
+   
+    color: rgb(2, 21, 231);
 }
