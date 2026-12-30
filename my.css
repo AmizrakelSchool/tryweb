@@ -14,7 +14,6 @@
     font-size: 90px;
 }
 #school{
-    margin-left: 20%;
     position: absolute;
     font-size: 20px;
     top: 0%;
@@ -23,10 +22,10 @@
     color: rgb(0, 21, 255);
 }
 #mgt{
-    margin-left: 20%;
+ 
     position: absolute;
     top: 4%;
-    left:24%;
+    left:54%;
    
     color: rgb(2, 21, 231);
 }
