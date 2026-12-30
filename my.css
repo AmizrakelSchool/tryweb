@@ -1,18 +1,25 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta=device-width, initial-scale="1.o">
-    <link rel="stylesheet" href="my.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
-</head>
-<body>
-    <div  id="div">
-    <img id="work" src="logoapk.jpg.jpg">
-<p id="separet">|</p>
-<p id="school"><b> Amizrake School<b></p>
-<p id="mgt"> (Managment)</p>
-</div>
-</body>
-</html>
+#div{
+    display: flex;
+}
+
+#work{
+    width: 90px;
+    height: 100px;
+}
+#separet{
+    color: rgb(224, 224, 1);
+     transform: translate(70%, -100%);
+    font-size: 90px;
+}
+#school{
+   
+    font-size: 20px;
+    transform: translate(10%, 3%);
+    white-space: nowrap;
+    color: rgb(0, 21, 255);
+}
+#mgt{ 
+    color: blue;
+    transform: translate(-120%, 190%);
+
+}
