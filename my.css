@@ -1,0 +1,19 @@
+#work{
+   transform: translateX() translateY();
+   width: 60px;
+}
+#separet{
+    font-size: 70px;
+    transform: translate(70px, -150px);
+    color: rgb(147, 147, 1);
+}
+#school{
+    font-size: 20px;
+    transform: translate(90px, -278px);
+    color: rgb(19, 4, 226);
+}
+#mgt
+{
+ transform: translate(120px, -298px);
+    color: rgb(11, 4, 226);
+}
