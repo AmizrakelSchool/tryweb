@@ -3,15 +3,18 @@
 }
 
 #work{
+    display: flex;
     width: 90px;
     height: 100px;
 }
 #separet{
+    display: flex;
     color: rgb(224, 224, 1);
      transform: translate(70%, -100%);
     font-size: 90px;
 }
 #school{
+    display: flex;
    
     font-size: 20px;
     transform: translate(10%, 3%);
@@ -19,6 +22,7 @@
     color: rgb(0, 21, 255);
 }
 #mgt{ 
+    display: flex;
     color: blue;
     transform: translate(-120%, 190%);
 
